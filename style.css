@@ -1,0 +1,156 @@
+
+*{margin: 0;}
+.alingtable{
+    text-align: center;
+    margin: 0px;
+}
+
+td{
+    width: 5%;
+   height: 7vh;
+}
+
+h1{
+    text-align: center;
+
+}
+
+p{
+    text-align: center;
+
+}
+
+span{
+    text-align: left;
+
+}
+
+
+.metais_alcalinos {
+    background-color:rgb(228, 174, 76);
+}
+
+table{
+        width: 98vw;
+        height: 90vh;
+}
+
+.nao_metais{
+
+    background-color:rgb(102, 204, 102);
+}
+
+.border{border-style: solid;
+        border-width: 1px;
+} 
+
+.metais_terrosos{ 
+
+    background-color:rgb(230, 230, 73);
+}
+
+.gases_nobres{
+    background-color:rgb(84, 163, 228)
+}
+
+.metais_transicao{
+
+    background-color: rgb(221, 120, 120);
+}
+
+.outros_metais{
+
+    background-color: rgb(166, 181, 209);
+}
+
+.semimetais{
+
+    background-color: rgb(55, 190, 190);
+}
+
+.halogenio{
+
+    background-color: rgb(147, 219, 243);
+}
+
+.lantanideos{
+
+    background-color: rgba(66, 236, 179, 0.767);
+}
+
+.actinidio{
+
+    background-color: rgb(236, 161, 236);
+}
+
+#halogenios { width: 30%;
+    height: 30%;
+    background-color: rgb(147, 219, 243);
+    margin-left: 70%;
+    border-radius: 5px;
+    }
+    
+    #nao-metais { width: 30%;
+        height: 30%;
+        background-color: rgb(102, 204, 102);
+        margin-left: 70%;
+        border-radius: 5px;
+    }
+    
+    #gases-nobres { width: 30%;
+        height: 30%;
+        background-color: rgb(84, 163, 228);
+        margin-left: 70%;
+        border-radius: 5px;
+    }
+    
+    #metais-alcalinos { width: 30%;
+        height: 30%;
+        background-color: rgb(228, 174, 76);
+        margin-left: 70%;
+        border-radius: 5px;
+    }
+    
+    #terrosos { width: 30%;
+        height: 30%;
+        background-color: rgb(230, 230, 73);
+        margin-left: 70%;
+        border-radius: 5px;
+    }
+    
+    #semimetais { width: 30%;
+        height: 30%;
+        background-color: rgb(55, 190, 190);
+        margin-left: 70%;
+        border-radius: 5px;
+    }
+    
+    #outros-metais { width: 30%;
+        height: 30%;
+        background-color: rgb(166, 181, 209);
+        margin-left: 70%;
+        border-radius: 5px;
+    }
+    
+    #lantanideos { width: 30%;
+        height: 30%;
+        background-color: rgba(66, 236, 179, 0.767);
+        margin-left: 70%;
+        border-radius: 5px;
+    }
+    
+    #actinidio { width: 30%;
+        height: 30%;
+        background-color: rgb(236, 161, 236);
+        margin-left: 70%;
+        border-radius: 5px;
+    }
+    
+    #metais_transicao { width: 30%;
+        height: 30%;
+        background-color: rgb(221, 120, 120);
+        margin-left: 70%;
+        border-radius: 5px;
+    }
+
+   
